@@ -1,0 +1,3 @@
+Each query subfolder contains a png displaying a sample of the results when ran in mongosh, and a txt file containing a description of the query and the query itself. To run each query, first connect to the database by entering mongosh database_name in a terminal, then copy and paste the queries into the terminal.
+
+For query 4: Run the first chunk to display the applicable record before modification. Run the second chunk to actually modify it. Run the third chunk to display the updated record to verify modification. 

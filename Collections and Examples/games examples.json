@@ -1,0 +1,91 @@
+// Each document represents one FRC game (one per year).
+// GamePickup and GameScoring are embedded each belongs to one
+// game and each robot's abiliites must be a subset of this
+{
+    "gameName": "Reefscape",
+    "theme": "Ocean",
+    "cargoCount": 2, // 2 types: Coral and Algae
+    "GamePickup": [
+        {
+            "ability": "AlgaeFloor"
+        },
+        {
+            "ability": "AlgaeReef"
+        },
+        {
+            "ability": "CoralFloor"
+        },
+        {
+            "ability": "CoralStation"
+        }
+    ],
+    "GameScoring": [
+        {
+            "ability": "AlgaeBarge"
+        },
+        {
+            "ability": "AlgaeProcessor"
+        },
+        {
+            "ability": "Coral1"
+        },
+        {
+            "ability": "Coral2"
+        },
+        {
+            "ability": "Coral3"
+        },
+        {
+            "ability": "Coral4"
+        },
+        {
+            "ability": "ShallowHang"
+        },
+        {
+            "ability": "DeepHang"
+        },
+        {
+            "ability": "Human"
+        }
+    ]
+}
+
+{
+    "gameName": "Charged Up",
+    "theme": "Energy",
+    "cargoCount": 2, // 2 types: Cones and Cubes
+    "GamePickup": [
+        {
+            "ability": "CubeFloor"
+        },
+        {
+            "ability": "ConeFloor"
+        },
+        {
+            "ability": "CubeStation"
+        },
+        {
+            "ability": "ConeStation"
+        }
+    ],
+    "GameScoring": [
+        {
+            "ability": "Cube1"
+        },
+        {
+            "ability": "Cube2"
+        },
+        {
+            "ability": "Cube3"
+        },
+        {
+            "ability": "Cone1"
+        },
+        {
+            "ability": "Cone2"
+        },
+        {
+            "ability": "Cone3"
+        }
+    ]
+}

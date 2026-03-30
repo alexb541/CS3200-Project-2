@@ -1,0 +1,132 @@
+// Each document represents a single competition.
+// MatchPerformance is embedded because each only has one competition
+// robotIDs track which robots competed at all,
+// SpecialEvent is embedded inside each MatchPerformance entry
+// because events only exist in the context of a match performance
+{
+    "competitionID": 6,
+    "competitionName": "Buckeye Regional",
+    "gameName": "Reefscape", // links to Game collection
+    "week": 6,
+    "year": 2025,
+    "city": "Cleveland",
+    "state": "Ohio",
+    "country": "USA",
+    "robotIDs": [
+        6,
+        15,
+        16,
+        31,
+        62,
+        76,
+        79,
+        89,
+        96,
+        109,
+        120,
+        123,
+        128,
+        134,
+        137,
+        159,
+        170,
+        176,
+        181,
+        186,
+        196,
+        209,
+        218,
+        221,
+        226,
+        230,
+        235,
+        244,
+        247,
+        253,
+        256,
+        267,
+        274,
+        293,
+        297,
+        311,
+        314,
+        323,
+        326,
+        329,
+        332,
+        335,
+        342,
+        345,
+        357,
+        360,
+        365,
+        368,
+        370,
+        372,
+        374,
+        375,
+        376,
+        378,
+        383
+    ],
+    "MatchPerformance": [
+        {
+            "matchID": 2413,
+            "robotID": 62, // links to Robot collection
+            "match": 1,
+            "alliance": "Red",
+            "auto": 15,
+            "teleop": 8,
+            "endgame": 0,
+            "rankingPoints": 4,
+            "penaltyCard": null,
+            "SpecialEvent": [ // embedded
+                { 
+                    "eventID": 608,
+                    "event": "Tipped"
+                },
+                {
+                    "eventID": 609,
+                    "event": "Died"
+                }
+            ]
+        },
+        {
+            "matchID": 2414,
+            "robotID": 376,
+            "match": 1,
+            "alliance": "Red",
+            "auto": 16,
+            "teleop": 1,
+            "endgame": 3,
+            "rankingPoints": 4,
+            "penaltyCard": null,
+            "SpecialEvent": [] // empty when no events
+        },
+        {
+            "matchID": 2415,
+            "robotID": 76,
+            "match": 1,
+            "alliance": "Red",
+            "auto": 15,
+            "teleop": 22,
+            "endgame": 5,
+            "rankingPoints": 4,
+            "penaltyCard": null,
+            "SpecialEvent": []
+        },
+        {
+            "matchID": 2416,
+            "robotID": 332,
+            "match": 1,
+            "alliance": "Blue",
+            "auto": 2,
+            "teleop": 7,
+            "endgame": 13,
+            "rankingPoints": 1,
+            "penaltyCard": null,
+            "SpecialEvent": []
+        }
+        // ... continues for all match performances
+    ]
+}

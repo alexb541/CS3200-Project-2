@@ -1,0 +1,17 @@
+Calculates average endgame score across all match performances for each competition.
+Displays competitionName, year, avgEndgame, sorts by year then competitionName.
+
+db.competitions.aggregate([
+    { $unwind: "$MatchPerformance" },
+    { $group: {
+        _id: { competitionName: "$competitionName", year: "$year" },
+        avgEndgame: { $avg: "$MatchPerformance.endgame" }
+    }},
+    { $sort: { "_id.year": 1, "_id.competitionName": 1 } },
+    { $project: {
+        _id: 0,
+        competitionName: "$_id.competitionName",
+        year: "$_id.year",
+        avgEndgame: { $round: ["$avgEndgame", 2] }
+    }}
+])

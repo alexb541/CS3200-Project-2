@@ -1,0 +1,4 @@
+Counts how many robots team 2228 has.
+This is also equivalent to how many games they competed in because each robot can only compete in one game.
+
+db.robots.countDocuments({ teamNumber: 2228 })

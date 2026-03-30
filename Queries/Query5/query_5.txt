@@ -1,0 +1,9 @@
+Finds all robots with a swerve drivebase and Coral4 in their scoring abilities.
+Displays robtID, teamNumber, robotName, and scoring abilities.
+
+db.robots.find(
+    { drivebase: "Swerve",
+      "RobotScoring.ability": "Coral4" },
+    { _id: 0, robotID: 1, teamNumber: 1, robotName: 1,
+      RobotScoring: 1 }
+)

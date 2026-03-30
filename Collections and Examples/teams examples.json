@@ -1,0 +1,84 @@
+// Each document represents a single FRC team.
+// TeamMember is embedded because of a composition relationship,
+// they cannot exist without a team.
+// Mentors have null gradClass, points, and compJob.
+// If pointsLevel is null, all membershave null points.
+{
+    "teamNumber": 2228,
+    "teamName": "CougarTech",
+    "rookieYear": 2008,
+    "pointsLevel": 8, // non-null, so students have points
+    "city": "Honeoye Falls",
+    "state": "New York",
+    "country": "USA",
+    "TeamMember": [
+        {
+            "memberID": 1269,
+            "memberName": "Yuki Peterson",
+            "gradClass": null, // null because mentor
+            "points": null, // null because mentor
+            "subTeam": "Build",
+            "compJob": null, // null because mentor
+            "isMentor": "Y"
+        },
+        {
+            "memberID": 1270,
+            "memberName": "Harper Cruz",
+            "gradClass": null,
+            "points": null,
+            "subTeam": "Build",
+            "compJob": null,
+            "isMentor": "Y"
+        },
+        {
+            "memberID": 1271,
+            "memberName": "Larry Thompson",
+            "gradClass": 2025,
+            "points": 0, // has a value because
+            "subTeam": "Business", // team pointsLevel is non-null
+            "compJob": null,
+            "isMentor": "N"
+        },
+        {
+            "memberID": 1273,
+            "memberName": "Nathan Castillo",
+            "gradClass": 2028,
+            "points": 14,
+            "subTeam": "Business",
+            "compJob": "Scouter",
+            "isMentor": "N"
+        }
+        // ... continues for all team members
+    ]
+}
+// Example with null pointsLevel — all members have null points
+{
+    "teamNumber": 48,
+    "teamName": "Team E.L.I.T.E.",
+    "rookieYear": 1998,
+    "pointsLevel": null, // null, so all points are null
+    "city": "Warren",
+    "state": "Ohio",
+    "country": "USA",
+    "TeamMember": [
+        {
+            "memberID": 52,
+            "memberName": "Steven Zhao",
+            "gradClass": null,
+            "points": null,
+            "subTeam": "Strategy",
+            "compJob": null,
+            "isMentor": "Y"
+        },
+        {
+            "memberID": 55,
+            "memberName": "Luke Nowak",
+            "gradClass": 2020,
+            "points": null, // null even for students because
+            "subTeam": "CAD", // team pointsLevel is null
+            "compJob": "Driver",
+            "isMentor": "N"
+        }
+        // ...
+    ]
+}

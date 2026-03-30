@@ -1,0 +1,93 @@
+// Each document represents one robot, built by one team for
+// one specific game/year.
+// RobotPickup and RobotScoring are embedded because 
+// gameName and teamNumber are required to link the robot to
+// its game and team
+{
+    "robotID": 123,
+    "gameName": "Reefscape", // links to Game collection
+    "teamNumber": 2228, // links to Team collection
+    "robotName": "Blaze",
+    "aprilTags": "N", // "Y" or "N"
+    "drivebase": "Mecanum",
+    "RobotPickup": [ // subset of Reefscape's GamePickup
+        {
+            "ability": "AlgaeFloor"
+        },
+        {
+            "ability": "CoralFloor"
+        },
+        {
+            "ability": "AlgaeReef"
+        },
+        {
+            "ability": "CoralStation"
+        }
+    ],
+    "RobotScoring": [ // subset of Reefscape's GameScoring
+        {
+            "ability": "AlgaeProcessor"
+        },
+        {
+            "ability": "DeepHang"
+        },
+        {
+            "ability": "ShallowHang"
+        },
+        {
+            "ability": "AlgaeBarge"
+        },
+        {
+            "ability": "Coral2"
+        },
+        {
+            "ability": "Human"
+        },
+        {
+            "ability": "Coral1"
+        },
+        {
+            "ability": "Coral3"
+        }
+    ]
+}
+
+{
+    "robotID": 4,
+    "gameName": "Charged Up",
+    "teamNumber": 48,
+    "robotName": "Blitz",
+    "aprilTags": "N",
+    "drivebase": "4-Wheel",
+    "RobotPickup": [ // subset of Charged Up's GamePickup
+        {
+            "ability": "ConeStation"
+        },
+        {
+            "ability": "CubeFloor"
+        },
+        {
+            "ability": "CubeStation"
+        },
+        {
+            "ability": "ConeFloor"
+        }
+    ],
+    "RobotScoring": [ // subset of Charged Up's GameScoring
+        {
+            "ability": "Cone3"
+        },
+        {
+            "ability": "Cone2"
+        },
+        {
+            "ability": "Cube3"
+        },
+        {
+            "ability": "Cube2"
+        },
+        {
+            "ability": "Cone1"
+        }
+    ]
+}

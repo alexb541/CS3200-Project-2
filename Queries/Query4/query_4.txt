@@ -1,0 +1,16 @@
+Updates team 48's Reefscape robot's drivebase from 4-wheel to swerve.
+
+db.robots.find(
+    { teamNumber: 48, gameName: "Reefscape" },
+    { _id: 0, robotID: 1, robotName: 1, drivebase: 1 }
+)
+
+db.robots.updateOne(
+    { teamNumber: 48, gameName: "Reefscape" },
+    { $set: { drivebase: "Swerve" } }
+)
+
+db.robots.find(
+    { teamNumber: 48, gameName: "Reefscape" },
+    { _id: 0, robotID: 1, robotName: 1, drivebase: 1 }
+)

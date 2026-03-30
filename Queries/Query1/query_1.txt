@@ -1,0 +1,10 @@
+Finds all teams in Ohio or Pennsylvania. 
+Displays each team's number, name, and state, sorts by state then name.
+
+db.teams.find(
+    { $or: [
+        { state: "Ohio" },
+        { state: "Pennsylvania" }
+    ]},
+    { _id: 0, teamNumber: 1, teamName: 1, state: 1 }
+).sort({ state: 1, teamName: 1 })
